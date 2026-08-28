@@ -1,0 +1,90 @@
+[
+  {
+    "date": "2024-09-15T11:38:47.524000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.706,
+    "interval": 0.706,
+    "driver_number": 81,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:38:49.672000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.668,
+    "interval": 0.668,
+    "driver_number": 81,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:38:54.187000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.549,
+    "interval": 0.549,
+    "driver_number": 81,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:38:57.494000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0,
+    "interval": 0,
+    "driver_number": 16,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:38:57.620000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.347,
+    "interval": 0.347,
+    "driver_number": 81,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:39:01.619000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0,
+    "interval": 0,
+    "driver_number": 81,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:39:01.739000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.046,
+    "interval": 0.046,
+    "driver_number": 16,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:39:07.737000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.082,
+    "interval": 0.082,
+    "driver_number": 16,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:39:12.749000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.367,
+    "interval": 0.367,
+    "driver_number": 16,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:39:18.585000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.238,
+    "interval": 0.238,
+    "driver_number": 16,
+    "meeting_key": 1245
+  },
+  {
+    "date": "2024-09-15T11:39:23.551000+00:00",
+    "session_key": 9598,
+    "gap_to_leader": 0.299,
+    "interval": 0.299,
+    "driver_number": 16,
+    "meeting_key": 1245
+  }
+]

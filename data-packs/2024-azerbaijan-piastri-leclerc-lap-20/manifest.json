@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "2024-azerbaijan-piastri-leclerc-lap-20",
+  "generatedAt": "2026-08-23T05:36:58.103Z",
+  "source": {
+    "provider": "OpenF1",
+    "meetingKey": 1245,
+    "sessionKey": 9598
+  },
+  "event": {
+    "timestamp": "2024-09-15T11:39:01.619Z",
+    "lapNumber": 20,
+    "attackingDriverNumber": 81,
+    "defendingDriverNumber": 16,
+    "positionAfter": 1,
+    "classification": "likely-on-track"
+  },
+  "rawFiles": [
+    {
+      "name": "overtakes",
+      "path": "raw/overtakes.json",
+      "rows": 1,
+      "sha256": "99cfb0831fd8db9bf1ae7df8185d9deac6f8c5b699cb6d7cb31ae4acd9cbb536"
+    },
+    {
+      "name": "drivers",
+      "path": "raw/drivers.json",
+      "rows": 2,
+      "sha256": "c3ac1b29b0f73cb48b2e0606834e42d2406e127effb6cca066164c963ee3380e"
+    },
+    {
+      "name": "laps",
+      "path": "raw/laps.json",
+      "rows": 2,
+      "sha256": "94d9f5ceb77a6a4edcb9f49d0586da58a3f4709583199d3ecc3ef226f0af6aa0"
+    },
+    {
+      "name": "stints",
+      "path": "raw/stints.json",
+      "rows": 4,
+      "sha256": "9258113e79475307dbdfbd2dc7ab385bc2c596fb66d6d7e721ab028c79907dee"
+    },
+    {
+      "name": "carData",
+      "path": "raw/car-data.json",
+      "rows": 292,
+      "sha256": "ce534da485b79aadf024d1bc5ef53fa2aeae3f05784f560a78ae1e43afd3441d"
+    },
+    {
+      "name": "location",
+      "path": "raw/location.json",
+      "rows": 292,
+      "sha256": "a2b8f4c1de43e560a8aa703192d3f6e50c5e895adb24b4785bb477bae44b1ac1"
+    },
+    {
+      "name": "position",
+      "path": "raw/position.json",
+      "rows": 14,
+      "sha256": "e18124ec076c25d197d4513f3a5a7e927086cd4251e4f6039ae45ef96360493f"
+    },
+    {
+      "name": "intervals",
+      "path": "raw/intervals.json",
+      "rows": 11,
+      "sha256": "98357663c074368b0ca9031c2ab60472ccc104d5a27cbcd1379534b473185ae8"
+    },
+    {
+      "name": "pit",
+      "path": "raw/pit.json",
+      "rows": 2,
+      "sha256": "ee1c1cb895cf7f3044b07c2f52469dfa2e0b569a7bd8e7bc444c9c16a877485e"
+    },
+    {
+      "name": "raceControl",
+      "path": "raw/race-control.json",
+      "rows": 115,
+      "sha256": "059973429e4dd20ddf994b71de9d1c16959520039df56b21719c008cd2a43781"
+    }
+  ],
+  "replayFile": {
+    "path": "replay-pack.json",
+    "sha256": "c0247629bdc067e934d5c73734ea553e9e6fa4c8a24784761a342b7c01140ec5"
+  }
+}

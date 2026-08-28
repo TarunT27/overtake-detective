@@ -1,0 +1,19 @@
+node_modules/
+dist/
+coverage/
+coverage-replay-pack/
+test-results/
+playwright-report/
+.qa-chrome-*/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local design and QA exports. Curated screenshots belong in docs/images.
+/*.png
+
